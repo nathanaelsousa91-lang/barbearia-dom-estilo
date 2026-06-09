@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agende seu horário na Barbearia Dom Estilo. Escolha o serviço, data e horário de forma rápida e prática.">
+  <title>Agendar Horário | Barbearia Dom Estilo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>">
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <a href="index.html" class="navbar__brand">
+          <span class="navbar__brand-icon">✂️</span>
+          Dom Estilo
+        </a>
+        <ul class="navbar__links">
+          <li><a href="index.html" class="navbar__link">Início</a></li>
+          <li><a href="agendamento.html" class="navbar__link navbar__link--active">Agendar</a></li>
+          <li><a href="admin.html" class="navbar__link">Painel</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Form Section -->
+      <section class="form-section">
+        <div class="container">
+          <div class="form-card fade-up">
+            <div class="form-card__header">
+              <div class="form-card__icon">📅</div>
+              <h1 class="form-card__title">Agendar Horário</h1>
+              <p class="form-card__subtitle">Preencha os dados abaixo para reservar seu horário</p>
+            </div>
+
+            <!-- Alert Messages -->
+            <div class="alert alert--success" id="alert-success">
+              <span>✅</span>
+              <span id="alert-success-text">Agendamento realizado com sucesso!</span>
+            </div>
+            <div class="alert alert--error" id="alert-error">
+              <span>❌</span>
+              <span id="alert-error-text">Ocorreu um erro.</span>
+            </div>
+
+            <form id="form-agendamento" novalidate>
+              <div class="form-group">
+                <label for="nome">Nome Completo <span class="required">*</span></label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  placeholder="Ex: João da Silva"
+                  required
+                  autocomplete="name"
+                  maxlength="100"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="telefone">Telefone <span class="required">*</span></label>
+                <input
+                  type="tel"
+                  id="telefone"
+                  name="telefone"
+                  placeholder="(11) 98765-4321"
+                  required
+                  autocomplete="tel"
+                  maxlength="20"
+                >
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="data">Data <span class="required">*</span></label>
+                  <input
+                    type="date"
+                    id="data"
+                    name="data"
+                    required
+                  >
+                </div>
+                <div class="form-group">
+                  <label for="horario">Horário <span class="required">*</span></label>
+                  <select id="horario" name="horario" required>
+                    <option value="">Selecione o horário</option>
+                    <option value="08:00">08:00</option>
+                    <option value="08:30">08:30</option>
+                    <option value="09:00">09:00</option>
+                    <option value="09:30">09:30</option>
+                    <option value="10:00">10:00</option>
+                    <option value="10:30">10:30</option>
+                    <option value="11:00">11:00</option>
+                    <option value="11:30">11:30</option>
+                    <option value="12:00">12:00</option>
+                    <option value="12:30">12:30</option>
+                    <option value="13:00">13:00</option>
+                    <option value="13:30">13:30</option>
+                    <option value="14:00">14:00</option>
+                    <option value="14:30">14:30</option>
+                    <option value="15:00">15:00</option>
+                    <option value="15:30">15:30</option>
+                    <option value="16:00">16:00</option>
+                    <option value="16:30">16:30</option>
+                    <option value="17:00">17:00</option>
+                    <option value="17:30">17:30</option>
+                    <option value="18:00">18:00</option>
+                    <option value="18:30">18:30</option>
+                    <option value="19:00">19:00</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="servico">Serviço <span class="required">*</span></label>
+                <select id="servico" name="servico" required>
+                  <option value="">Selecione o serviço</option>
+                  <option value="Corte">💇‍♂️ Corte — R$ 35,00</option>
+                  <option value="Barba">🧔 Barba — R$ 25,00</option>
+                  <option value="Corte + Barba">✨ Corte + Barba — R$ 55,00</option>
+                </select>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary btn--large" id="btn-agendar">
+                  ✂️ Confirmar Agendamento
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Barbearia Dom Estilo — Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

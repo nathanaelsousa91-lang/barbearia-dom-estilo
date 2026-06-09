@@ -1,0 +1,22 @@
+{
+  "name": "barbearia-dom-estilo",
+  "version": "1.0.0",
+  "description": "Sistema de agendamento - Barbearia Dom Estilo",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "keywords": ["barbearia", "agendamento"],
+  "author": "Barbearia Dom Estilo",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Painel Administrativo da Barbearia Dom Estilo. Gerencie todos os agendamentos.">
+  <title>Painel Administrativo | Barbearia Dom Estilo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>">
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <a href="index.html" class="navbar__brand">
+          <span class="navbar__brand-icon">✂️</span>
+          Dom Estilo
+        </a>
+        <ul class="navbar__links">
+          <li><a href="index.html" class="navbar__link">Início</a></li>
+          <li><a href="agendamento.html" class="navbar__link">Agendar</a></li>
+          <li><a href="admin.html" class="navbar__link navbar__link--active">Painel</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <section class="admin-section">
+        <div class="container">
+
+          <!-- Admin Header -->
+          <div class="admin-header">
+            <div>
+              <h1 class="admin-header__title">📋 Painel de Agendamentos</h1>
+            </div>
+            <div style="display: flex; align-items: center; gap: var(--space-md);">
+              <span class="admin-header__count" id="total-count">0 agendamentos</span>
+              <button class="btn btn--outline btn--small" id="btn-refresh" title="Atualizar lista">
+                🔄 Atualizar
+              </button>
+            </div>
+          </div>
+
+          <!-- Filter Bar -->
+          <div class="filter-bar" id="filter-bar">
+            <input type="date" id="filter-data" placeholder="Filtrar por data" title="Filtrar por data">
+            <select id="filter-servico" title="Filtrar por serviço">
+              <option value="">Todos os serviços</option>
+              <option value="Corte">Corte</option>
+              <option value="Barba">Barba</option>
+              <option value="Corte + Barba">Corte + Barba</option>
+            </select>
+          </div>
+
+          <!-- Alert Messages -->
+          <div class="alert alert--success" id="admin-alert-success">
+            <span>✅</span>
+            <span id="admin-alert-success-text"></span>
+          </div>
+          <div class="alert alert--error" id="admin-alert-error">
+            <span>❌</span>
+            <span id="admin-alert-error-text"></span>
+          </div>
+
+          <!-- Table -->
+          <div class="table-responsive">
+            <div id="table-container">
+              <!-- Table or empty state will be rendered here by JS -->
+              <div class="table-wrapper table-wrapper--empty">
+                <div class="empty-icon">📭</div>
+                <p class="empty-text">Carregando agendamentos...</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Barbearia Dom Estilo — Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
